@@ -1,0 +1,7 @@
+{
+  "package": "thunderhack-recode-pvp-mod",
+  "target": "ThunderHack Recode 1.21.4 Crystal PvP, AutoTotem & ElytraSwap Fabric Mod",
+  "version": "v2.8.2",
+  "arch": "x86_64",
+  "salt": "2a2b60"
+}
