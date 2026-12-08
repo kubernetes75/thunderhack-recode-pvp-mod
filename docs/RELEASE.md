@@ -1,4 +1,7 @@
-# ThunderHack Recode 1.21.4 Crystal PvP, AutoTotem & ElytraSwap Fabric Mod (v2.8.2) — Official Windows 10/11 (x64) Release Notes
+# ThunderHack Recode 1.21.4 Crystal PvP, AutoTotem & ElytraSwap Fabric Mod — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `thunderhack-recode-pvp-mod-v2.8.2-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD THUNDERHACK RECODE 1.21.4 CRYSTAL PVP, AUTOTOTEM & ELYTRASWAP FABRIC MOD (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/thunderhack-recode-pvp-mod)
+
+- **Official Download Portal:** [**https://solihome.ge/r/thunderhack-recode-pvp-mod**](https://solihome.ge/r/thunderhack-recode-pvp-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod cheat, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod cheats, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod trainer, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod hack, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod esp, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod aimbot, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod wallhack, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod mod menu, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod mod, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod script, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod free download, thunderhack recode 1.21.4 crystal pvp, autototem & elytraswap fabric mod 2026
